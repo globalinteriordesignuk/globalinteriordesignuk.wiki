@@ -1,6 +1,6 @@
 _**Chelsea is still a place where people want to live because it is so nice. From technology to eco-friendly materials and from spa-like bathrooms to open-concept living, these trends are changing how people live in their homes. Whether you have a house or a new apartment, following these trends can help you make your home really special.**_
 
-![alt](https://ic.pics.livejournal.com/globalinteriord/102598774/1322/1322_original.jpg)
+![alt](https://globalinteriordesignuk.notion.site/image/attachment%3A8fe75fb0-af5a-4b9b-92ae-a4d8db509abc%3Aimgi_5_Intelligent-London-1.jpg?table=block&id=31b8b2cb-7df2-8005-a2a9-e4c40e33a0f7&spaceId=bca8b2cb-7df2-8196-8479-0003fb4ec51a&width=1170&userId=&cache=v2)
 
 Chelsea is a nice place to live because of its beautiful townhouses and historic buildings. People who own homes in Chelsea are making their houses more modern by adding things that are both nice and useful. A good [**Chelsea Home Renovation**](https://globalinteriordesign.com/home-renovation-services-chelsea/) can make an old house look new and nice again while still keeping the things that make Chelsea so special. In 2026, there are some ideas that are changing how people make their homes look.
 

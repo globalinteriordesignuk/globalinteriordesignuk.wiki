@@ -4,7 +4,7 @@ While creating a home, you will want it to look beautiful and functional. Well, 
 
 This article narrates why hiring the best interior designer makes more sense while decorating your home:
 
-![alt](https://www.dropbox.com/paper/ep/redirect/image?url=https%3A%2F%2Fpaper-attachments.dropboxusercontent.com%2Fs_03C1FF1A0E59594665F9A318E1F9F9B345DDDD9040F4FDC45887509F374A74BC_1775564682212_imgi_6_Ealing-1.jpg&hmac=PWX3LPkIc5ryqQ4sVWNs5EP%2Bxz%2B%2FwGtsboOx0FXmAx0%3D)
+![alt](https://globalinteriordesignuk.bcz.com/c/u/9i/Wl/-L6Hqq/XiyKizpLcRvauv5H1oUac9mmgYxEsVP8mvDpp6QVesw/imgi_6_Ealing-1.jpg)
 
 **Professional Expertise**
 

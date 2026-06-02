@@ -1,6 +1,6 @@
 _**London homeowners are transforming small properties into luxurious, functional spaces through smart layouts, custom storage, premium finishes, and personalised designs. Open-plan living, technology integration, and professional interior design services help maximise space, comfort, style, and long-term property value.**_
 
-![alt](https://ucf540a3363f7dcb47a8051808c0.previews.dropboxusercontent.com/p/thumb/ADBMZiwMfqGkQDoBw-1mWsCOL6cAbmxXt86k_ogrCRW3E1UtDdcy8T7Hkr6_fNu0AUKosU05dEUMaQNhRJb6EJ2Z69Ag4Hh8vj7TpxGe_EvEkpmyDmnmGSZMLHWBh7kX1zefLvZH2fdhMvBVyFwFoB5Dp8-5XVbb2yDOIW7lD-T2L6IJkP_gD4AAV0J6_XCvphdoCt9-r3wVEHlGRs_qwZo5W9pFAU0LvrbAON4XbjnyJKSiY7uq9TxsoY6eU_kCyyG2w6zOm_nGNUOzJM-LTfEb3MBmQPO4buzEtzLVnLw8VjSLVRfnAU6Ru7kmbEsmf8homHHWWOGHnJnS5XxotBv8Kx3NPhO2FwJnpbqBgJNzSF_LtL9b0EkSbzLY7T02q9WkLe25FzSK4YcAs577buLcfYHkT8R3OxzjWrj_OPhofw/p.jpeg)
+<img width="873" height="595" alt="image" src="https://github.com/user-attachments/assets/94cb5bf9-2564-4c7d-809c-22a423e91d2b" />
 
 <p>Living in London often means you have to make the most of the space you have. People who own homes are showing that even small homes can be really nice and feel big. They are doing this by being creative with the way they lay out their homes, using custom storage solutions and picking quality finishes. A lot of people in London are doing <a href="https://globalinteriordesign.com/home-redesign-services-london/"><strong>Home Redesigns London</strong></a> projects to make their small homes feel fancy and comfortable.</p>
 <h3><strong>Making Every Inch Count</strong></h3>
